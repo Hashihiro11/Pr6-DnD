@@ -1,0 +1,21 @@
+{
+  "level": 1,
+  "raceName": "dragonborn",
+  "className": "ranger",
+  "name": "Jareth",
+  "stats": {
+    "STR": 11,
+    "WIS": 12,
+    "CON": 9,
+    "DEX": 10,
+    "CHA": 17,
+    "INT": 15
+  },
+  "skills": [],
+  "equipment": [
+    "Longbow",
+    "Arrow"
+  ],
+  "hitPoints": 10,
+  "armorClass": 10
+}
